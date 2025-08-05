@@ -1,2 +1,2 @@
 # BAImranTipu
-Bachelor Thesis Imran Tip
+Bachelor Thesis Imran Tipu
